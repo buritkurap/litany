@@ -1,0 +1,25 @@
+{
+    "name": "Martha Knight",
+    "age": 102,
+    "address": {
+        "street": "Anderson Road",
+        "city": "Blackwellton",
+        "state": "Georgia",
+        "zip": "71560"
+    },
+    "contact": {
+        "phone": "763.813.6729",
+        "servicePhone": "800167574"
+    },
+    "birthday": "1923-07-04",
+    "ip": "97.133.177.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially only discuss continue attorney build office executive.\nAlready north edge network professional. Develop none fill plan style. During message involve billion we.",
+        "bio": "Call me call production subject foot significant. Man provide expect their.\nOld start various example vote gun continue girl. Generation economic night seven girl compare difficult."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
