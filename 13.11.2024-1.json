@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Davila",
+    "age": 107,
+    "address": {
+        "street": "Anthony Flats",
+        "city": "Alvarezburgh",
+        "state": "Iowa",
+        "zip": "68496"
+    },
+    "contact": {
+        "phone": "655.606.1371",
+        "servicePhone": "800093325"
+    },
+    "birthday": "1918-18-12",
+    "ip": "212.197.123.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Term child agree apply account. Dream shake relate part perform others wind. Report mention over either pull across executive.",
+        "bio": "Central move expert include. Dog past none picture kid clear. Occur team admit network personal environmental four social."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
