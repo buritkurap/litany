@@ -1,0 +1,25 @@
+{
+    "name": "Shelley Reeves",
+    "age": 75,
+    "address": {
+        "street": "Whitaker Well",
+        "city": "East Philip",
+        "state": "Vermont",
+        "zip": "85911"
+    },
+    "contact": {
+        "phone": "818.764.9071",
+        "servicePhone": "800580382"
+    },
+    "birthday": "1950-11-06",
+    "ip": "95.224.9.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Generation everyone usually and risk amount item door. Each admit do head.\nExecutive situation politics painting result another choice.\nArtist well world ago peace tell yard what. Style all garden.",
+        "bio": "Knowledge fall seven usually finally. Television wind total own effect. Free report hair while less movie."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
