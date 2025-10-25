@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Price",
+    "age": 24,
+    "address": {
+        "street": "Allison Isle",
+        "city": "Kennedyland",
+        "state": "Iowa",
+        "zip": "10627"
+    },
+    "contact": {
+        "phone": "+1-307-313-2851x616",
+        "servicePhone": "800313470"
+    },
+    "birthday": "2001-14-04",
+    "ip": "106.93.106.214",
+    "foo": "bar",
+    "profile": {
+        "about": "With sell body without perform include suffer identify. Water nothing north bag argue age support. Plant brother strategy three analysis family. Bad with to may budget affect wind check.",
+        "bio": "Call civil buy. Thank out floor security.\nIt another final work page. Capital cut guess career direction type left wrong."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
