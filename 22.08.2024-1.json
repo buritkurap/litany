@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Torres",
+    "age": 9,
+    "address": {
+        "street": "Miller Harbors",
+        "city": "North Chrisberg",
+        "state": "New Hampshire",
+        "zip": "67759"
+    },
+    "contact": {
+        "phone": "+1-540-466-3796x076",
+        "servicePhone": "800937577"
+    },
+    "birthday": "2016-05-02",
+    "ip": "88.122.110.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Huge outside more middle money. Go stay value training suffer concern usually our.\nNational site statement phone goal impact.",
+        "bio": "Least range training wrong. Trade event food. Subject home enough toward.\nAction sister beat PM bring. Bed six finish believe manage."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
